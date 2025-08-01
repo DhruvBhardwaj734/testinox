@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="InoxDev - India's first DevOps-for-Startups tech ecosystem. Expert DevSecOps, Full Stack Development, Cloud Migration, and Cybersecurity solutions." />
+    <meta name="keywords" content="DevSecOps, Full Stack Development, Cloud Migration, Cybersecurity, SaaS Development, UI/UX Design, Startup Technology" />
+    <meta name="author" content="InoxDev" />
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="InoxDev - DevSecOps & Full Stack Innovation Hub" />
+    <meta property="og:description" content="Your one-stop DevSecOps & Full Stack Innovation Hub for startups" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://inoxdev.com" />
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="InoxDev - DevSecOps Solutions" />
+    <meta name="twitter:description" content="Expert DevSecOps and Full Stack Development for Startups" />
+    
+    <title>InoxDev - DevSecOps & Full Stack Innovation Hub</title>
+    
+    <!-- Preload critical resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "TechCompany",
+        "name": "InoxDev",
+        "url": "https://inoxdev.com",
+        "description": "India's first DevOps-for-Startups tech ecosystem",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Gurugram",
+            "addressRegion": "Haryana",
+            "addressCountry": "IN"
+        },
+        "sameAs": [
+            "https://linkedin.com/company/inoxdev",
+            "https://github.com/inoxdev"
+        ]
+    }
+    </script>
+    
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style_2.css">
+</head>
+<body>
+    <!-- Cosmic particles background -->
+    <div class="cosmic-particles" id="particles"></div>
+
+    <header class="navbar" id="navbar">
+        <div class="logo-container">
+            <div class="logo" aria-label="InoxDev Logo" img src="C:\Users\mayan\Downloads\inoxdev_logo.png\"></div>
+            <span class="logo-text">InoxDev</span>
+        </div>
+        <nav>
+            <div class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="nav-menu" role="menubar">
+                <li role="none"><a href="#home" role="menuitem">Home</a></li>
+                <li role="none"><a href="#services" role="menuitem">Services</a></li>
+                <li role="none"><a href="#team" role="menuitem">Team</a></li>
+                <li role="none"><a href="#projects" role="menuitem">Projects</a></li>
+                <li role="none"><a href="#testimonials" role="menuitem">Reviews</a></li>
+                <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
+                <li role="none"><a href="#login" role="menuitem">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="section">
+            <div class="content">
+                <h1>
+                    <span class="typing-text">Welcome to InoxDev</span>
+                </h1>
+                <p class="subtitle">India's First DevOps-for-Startups Tech Ecosystem</p>
+                <p>Empowering startups with cutting-edge DevSecOps, Full Stack Development, Security and Cloud Solutions</p>
+                
+                <!-- Stats Section -->
+                <div class="stats-container">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="50">0</span>
+                        <span class="stat-label">Projects Completed</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="45+">0</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="99+">0</span>
+                        <span class="stat-label">Uptime %</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="24+">0</span>
+                        <span class="stat-label">Team Members</span>
+                    </div>
+                </div>
+
+                <button class="glow-button" onclick="scrollToSection('services')" aria-describedby="explore-description">
+                    <span class="loading-spinner" id="explore-spinner"></span>
+                    Explore Our Services
+                </button>
+                <div id="explore-description" class="sr-only">Navigate to our services section</div>
+            </div>
+        </section>
+
+        <section id="services" class="section">
+            <h2>Our Expert Services</h2>
+            <p>Comprehensive technology solutions designed specifically for startups and growing businesses</p>
+            <div class="card-container">
+                <article class="card" tabindex="0">
+                    <div class="card-icon" aria-hidden="true">⚡</div>
+                    <h3>Full Stack Development</h3>
+                    <p>End-to-end web application development using modern frameworks and best practices for scalable, high-performance solutions.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                    </div>
+                    <button class="glow-button button-small" onclick="openServiceModal('fullstack')">Learn More</button>
+                </article>
+
+                <article class="card" tabindex="0">
+                    <div class="card-icon" aria-hidden="true">🔒</div>
+                    <h3>DevSecOps Solutions</h3>
+                    <p>Integrate security into every stage of your development lifecycle with automated CI/CD pipelines and comprehensive monitoring.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">Kubernetes</span>
+                        <span class="tech-tag">Jenkins</span>
+                        <span class="tech-tag">GitLab CI</span>
+                        <span class="tech-tag">Terraform</span>
+                    </div>
+                    <button class="glow-button button-small" onclick="openServiceModal('devsecops')">Learn More</button>
+                </article>
+
+                <article class="card" tabindex="0">
+                    <div class="card-icon" aria-hidden="true">☁️</div>
+                    <h3>Cloud Services & Migration</h3>
+                    <p>Expert cloud architecture design and migration services for AWS, Azure, and GCP with focus on cost optimization.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">AWS</span>
+                        <span class="tech-tag">Azure</span>
+                        <span class="tech-tag">GCP</span>
+                        <span class="tech-tag">Serverless</span>
+                        <span class="tech-tag">Microservices</span>
+                    </div>
+                    <button class="glow-button button-small" onclick="openServiceModal('cloud')">Learn More</button>
+                </article>
+
+                <article class="card" tabindex="0">
+                    <div class="card-icon" aria-hidden="true">🛡️</div>
+                    <h3>Cybersecurity Audits</h3>
+                    <p>Comprehensive security assessments, penetration testing, and compliance audits to protect your digital assets.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">OWASP</span>
+                        <span class="tech-tag">ISO 27001</span>
+                        <span class="tech-tag">SOC 2</span>
+                        <span class="tech-tag">GDPR</span>
+                        <span class="tech-tag">Pen Testing</span>
+                    </div>
+                    <button class="glow-button button-small" onclick="openServiceModal('security')">Learn More</button>
+                </article>
+
+                <article class="card" tabindex="0">
+                    <div class="card-icon" aria-hidden="true">🚀</div>
+                    <h3>SaaS Product Development</h3>
+                    <p>From MVP to scale - complete SaaS product development with multi-tenant architecture and subscription management.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Multi-tenant</span>
+                        <span class="tech-tag">Stripe API</span>
+                        <span class="tech-tag">Analytics</span>
+                        <span class="tech-tag">API Design</span>
+                        <span class="tech-tag">Scaling</span>
+                    </div>
+                    <button class="glow-button button-small" onclick="openServiceModal('saas')">Learn More</button>
+                </article>
+
+                <article class="card" tabindex="0">
+                    <div class="card-icon" aria-hidden="true">🎨</div>
+                    <h3>UI/UX Design</h3>
+                    <p>User-centered design approach creating intuitive interfaces that drive engagement and conversion for your products.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Figma</span>
+                        <span class="tech-tag">Adobe XD</span>
+                        <span class="tech-tag">Prototyping</span>
+                        <span class="tech-tag">User Research</span>
+                        <span class="tech-tag">A/B Testing</span>
+                    </div>
+                    <button class="glow-button button-small" onclick="openServiceModal('design')">Learn More</button>
+                </article>
+            </div>
+        </section>
+
+        <section id="team" class="section">
+            <h2>Meet Our Expert Team</h2>
+            <p>Passionate professionals dedicated to delivering exceptional results for your projects</p>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="team-avatar">MK</div>
+                    <h3>Mayank</h3>
+                    <p class="team-role">Co-Founder</p>
+                    <p>A tech enthusiast with a relentless drive to innovate, Mayank is the strategic force behind InoxDev. With deep roots in full-stack development and DevSecOps, he leads the company’s vision to build India’s first complete tech ecosystem—from talent to technology. His goal? Transform startups with speed, security, and scalability.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Co-founder</span>
+                        <span class="tech-tag">Vision Architect</span>
+                        <!-- <span class="tech-tag">Kubernetes</span>
+                        <span class="tech-tag">Security</span> -->
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="team-avatar">DK</div>
+                    <h3>Dhruv Kumar Bhardwaj</h3>
+                    <p class="team-role">Co-Founder</p>
+                    <p>Dhruv brings balance, precision, and execution power to InoxDev. With a passion for cybersecurity and cloud infrastructure, he ensures every client project runs smoothly and securely. As the backbone of our operations, Dhruv turns ambitious ideas into structured, scalable realities.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Co-Founder</span>
+                        <span class="tech-tag">Operations Lead</span>
+                        <!-- <span class="tech-tag">Python</span> -->
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="team-avatar">AM</div>
+                    <h3>Amit Mehta</h3>
+                    <p class="team-role">UI/UX Design Lead</p>
+                    <p>Creative designer with 8+ years experience in creating user-centered digital experiences.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Design Systems</span>
+                        <span class="tech-tag">Figma</span>
+                        <span class="tech-tag">User Research</span>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="team-avatar">PS</div>
+                    <h3>Priya Singh</h3>
+                    <p class="team-role">Product Strategy Director</p>
+                    <p>Former startup founder with expertise in product development and go-to-market strategies.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Product Strategy</span>
+                        <span class="tech-tag">Analytics</span>
+                        <span class="tech-tag">Growth</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <h2>Featured Success Stories</h2>
+            <p>Real projects, real results - see how we've helped startups achieve their technology goals</p>
+            <div class="card-container">
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">🏫</div>
+                    <h3>EduTech SaaS Platform</h3>
+                    <p>Comprehensive school management system serving 50+ institutions with 10,000+ students. Features include attendance tracking, digital report cards, and real-time parent notifications.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">AWS</span>
+                    </div>
+                    <p><strong>Results:</strong> 40% reduction in administrative overhead, 95% parent satisfaction rate</p>
+                    <button class="glow-button button-small" onclick="openProjectModal('edutech')">View Case Study</button>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">📊</div>
+                    <h3>Startup DevSecOps Dashboard</h3>
+                    <p>Real-time security and deployment monitoring dashboard for a fintech startup, integrating 15+ security tools with automated compliance reporting.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Kubernetes</span>
+                        <span class="tech-tag">Grafana</span>
+                    </div>
+                    <p><strong>Results:</strong> 80% faster deployment cycles, zero security incidents in 18 months</p>
+                    <button class="glow-button button-small" onclick="openProjectModal('dashboard')">Learn More</button>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">💼</div>
+                    <h3>InoxCRM - Custom CRM Solution</h3>
+                    <p>Our proprietary CRM system designed for technology companies, featuring lead tracking, project management, and automated client communication.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Vue.js</span>
+                        <span class="tech-tag">Django</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">Redis</span>
+                    </div>
+                    <p><strong>Results:</strong> 60% improvement in sales team efficiency, 300% increase in lead conversion</p>
+                    <button class="glow-button button-small" onclick="openProjectModal('crm')">Explore Features</button>
+                </article>
+            </div>
+        </section>
+
+        <section id="testimonials" class="section">
+            <h2>What Our Clients Say</h2>
+            <p>Don't just take our word for it - hear from the startups we've helped succeed</p>
+            <div class="testimonial-slider">
+                <div class="testimonial active">
+                    <p class="testimonial-text">"InoxDev transformed our entire development process. Their DevSecOps implementation reduced our deployment time by 80% while maintaining the highest security standards."</p>
+                    <div class="testimonial-author">Vikram Patel</div>
+                    <div class="testimonial-role">CTO, TechStart Solutions</div>
+                </div>
+                <div class="testimonial">
+                    <p class="testimonial-text">"The team's expertise in cloud migration saved us over ₹2 lakhs per month in infrastructure costs. Their proactive monitoring prevented three major outages."</p>
+                    <div class="testimonial-author">Anjali Gupta</div>
+                    <div class="testimonial-role">Founder, GreenTech Innovations</div>
+                </div>
+                <div class="testimonial">
+                    <p class="testimonial-text">"Working with InoxDev was a game-changer. They built our entire SaaS platform from scratch and helped us scale to 1000+ users within 6 months."</p>
+                    <div class="testimonial-author">Michael Chen</div>
+                    <div class="testimonial-role">CEO, DataFlow Analytics</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="section">
+            <h2>Frequently Asked Questions</h2>
+            <p>Get answers to common questions about our services and processes</p>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" tabindex="0" onclick="toggleFaq(this)" onkeypress="handleFaqKeypress(event, this)">
+                        <span>How long does a typical project take?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Project timelines vary based on complexity. A simple web application typically takes 4-6 weeks, while comprehensive SaaS platforms may require 3-6 months. We provide detailed timelines during our initial consultation.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" tabindex="0" onclick="toggleFaq(this)" onkeypress="handleFaqKeypress(event, this)">
+                        <span>Do you provide ongoing support and maintenance?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We offer comprehensive support packages including 24/7 monitoring, regular updates, security patches, and performance optimization. Our support team is available via multiple channels.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" tabindex="0" onclick="toggleFaq(this)" onkeypress="handleFaqKeypress(event, this)">
+                        <span>What makes InoxDev different from other agencies?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We're India's first DevOps-for-Startups ecosystem, combining development, security, and operations under one roof. Our team has real startup experience and focuses on scalable, cost-effective solutions.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" tabindex="0" onclick="toggleFaq(this)" onkeypress="handleFaqKeypress(event, this)">
+                        <span>Can you help with cloud cost optimization?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! Our cloud experts regularly help clients reduce infrastructure costs by 30-60% through right-sizing, reserved instances, spot instances, and architectural optimizations.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" tabindex="0" onclick="toggleFaq(this)" onkeypress="handleFaqKeypress(event, this)">
+                        <span>Do you offer internship opportunities?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We run a comprehensive internship program with real-world projects, dedicated mentorship, and clear pathways to full-time positions. Apply through our contact form for current openings.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <h2>Let's Build Something Amazing Together</h2>
+            <p>Ready to transform your startup with cutting-edge technology? Get in touch for a free consultation.</p>
+            
+            <div class="contact-form">
+                <div class="form-success" id="contact-success">
+                    <strong>Message sent successfully!</strong> We'll get back to you within 24 hours.
+                </div>
+                
+                <form id="contact-form" onsubmit="handleContactSubmit(event)" novalidate>
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" class="form-input" required>
+                        <div class="form-error" id="name-error">Please enter your full name</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" class="form-input" required>
+                        <div class="form-error" id="email-error">Please enter a valid email address</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="company">Company Name</label>
+                        <input type="text" id="company" name="company" class="form-input">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="service">Service Interest</label>
+                        <select id="service" name="service" class="form-input">
+                            <option value="">Select a service</option>
+                            <option value="fullstack">Full Stack Development</option>
+                            <option value="devsecops">DevSecOps Solutions</option>
+                            <option value="cloud">Cloud Services</option>
+                            <option value="security">Cybersecurity Audit</option>
+                            <option value="saas">SaaS Development</option>
+                            <option value="design">UI/UX Design</option>
+                            <option value="consultation">Free Consultation</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="budget">Project Budget (Optional)</label>
+                        <select id="budget" name="budget" class="form-input">
+                            <option value="">Select budget range</option>
+                            <option value="under-5">Under ₹5 Lakhs</option>
+                            <option value="5-15">₹5-15 Lakhs</option>
+                            <option value="15-50">₹15-50 Lakhs</option>
+                            <option value="above-50">Above ₹50 Lakhs</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Project Details *</label>
+                        <textarea id="message" name="message" class="form-input" rows="5" placeholder="Tell us about your project, timeline, and specific requirements..." required></textarea>
+                        <div class="form-error" id="message-error">Please describe your project requirements</div>
+                    </div>
+                    
+                    <button type="submit" class="glow-button" id="contact-submit">
+                        <span class="loading-spinner" id="contact-spinner"></span>
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <section id="login" class="section">
+            <h2>Client Portal Access</h2>
+            <p>Access your project dashboard, track progress, and communicate with your dedicated team.</p>
+            
+            <div class="auth-form">
+                <div class="form-success" id="login-success">
+                    <strong>Login successful!</strong> Redirecting to your dashboard...
+                </div>
+                
+                <form id="login-form" onsubmit="handleLoginSubmit(event)" novalidate>
+                    <div class="form-group">
+                        <label for="login-email">Email Address *</label>
+                        <input type="email" id="login-email" name="email" class="form-input" required>
+                        <div class="form-error" id="login-email-error">Please enter a valid email address</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">Password *</label>
+                        <input type="password" id="password" name="password" class="form-input" required>
+                        <div class="form-error" id="password-error">Please enter your password</div>
+                    </div>
+                    
+                    <button type="submit" class="glow-button" id="login-submit">
+                        <span class="loading-spinner" id="login-spinner"></span>
+                        Sign In
+                    </button>
+                    
+                    <p style="margin-top: 1.5rem; text-align: center;">
+                        <a href="#" onclick="showForgotPassword()" style="color: var(--primary-purple); text-decoration: none;">Forgot Password?</a>
+                    </p>
+                    <p style="text-align: center; color: var(--text-gray);">
+                        New client? <a href="#contact" style="color: var(--primary-blue); text-decoration: none; font-weight: 600;">Contact us to get started</a>
+                    </p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>InoxDev</h3>
+                <p>India's first DevOps-for-Startups tech ecosystem providing development, security, and cloud deployment under one roof.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="LinkedIn" title="Follow us on LinkedIn">💼</a>
+                    <a href="#" class="social-link" aria-label="GitHub" title="Check our GitHub">🔧</a>
+                    <a href="#" class="social-link" aria-label="Twitter" title="Follow us on Twitter">🐦</a>
+                    <a href="#" class="social-link" aria-label="Instagram" title="Follow us on Instagram">📷</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Services</h3>
+                <p><a href="#services">Full Stack Development</a></p>
+                <p><a href="#services">DevSecOps Solutions</a></p>
+                <p><a href="#services">Cloud Migration</a></p>
+                <p><a href="#services">Cybersecurity Audits</a></p>
+                <p><a href="#services">SaaS Development</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Company</h3>
+                <p><a href="#team">Our Team</a></p>
+                <p><a href="#projects">Case Studies</a></p>
+                <p><a href="#testimonials">Testimonials</a></p>
+                <p><a href="#faq">FAQ</a></p>
+                <p><a href="#contact">Careers</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p>📍 Gurugram, Haryana, India</p>
+                <p>📧 hello@inoxdev.com</p>
+                <p>📞 +91 98765 43210</p>
+                <p>🕒 Mon-Fri: 9:00 AM - 7:00 PM IST</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 InoxDev. All rights reserved. | <a href="#" style="color: var(--primary-purple);">Privacy Policy</a> | <a href="#" style="color: var(--primary-purple);">Terms of Service</a></p>
+        </div>
+    </footer>
+
+    <!-- Theme toggle button -->
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme" title="Toggle light/dark theme">
+        🌙
+    </button>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script_2.js"></script>
+</body>
+</html>
